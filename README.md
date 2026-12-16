@@ -6,6 +6,6 @@ How to use:
 
 or
 
-@font-face { font-family: 'SalmonTypewriter'; src: url('https://cazzate.github.io/Salmon-Typewriter-hosting/Salmon Typewriter 9 Bold.ttf') format('truetype'); font-weight: normal; font-style: normal; }
+@font-face { font-family: 'SalmonTypewriter'; src: url('https://cazzate.github.io/Salmon-Typewriter-hosting/Salmon%20Typewriter%209%20Bold.ttf') format('truetype'); font-weight: normal; font-style: normal; }
 
 { font-family: 'SalmonTypewriter', sans-serif; }
